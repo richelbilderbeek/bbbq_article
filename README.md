@@ -1,5 +1,7 @@
 # bbbq_article
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/bbbq_article/).
+
 Branch   |[![GitHub Actions logo](pics/GitHubActions.png)](https://github.com/richelbilderbeek/bbbq_article/actions)                                     
 ---------|--------------------------------------------------------------------------------------------------
 `master` |[![Build LaTeX document](https://github.com/richelbilderbeek/bbbq_article/actions/workflows/build_latex.yaml/badge.svg?branch=master)](https://github.com/richelbilderbeek/bbbq_article/actions/workflows/build_latex.yaml)
